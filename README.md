@@ -10,6 +10,7 @@
 
 ## 文件说明
 
+- `sakana.m4a`：未经修复的原始来源音频，保留了 `na` 后半段混入的其他人声，可用于追溯来源及比较修复前后的效果。
 - `sakana-restored-clean-ending.wav`：无损母版，24 位 PCM、44.1 kHz、双声道。
 - `sakana-restored-clean-ending.m4a`：便于播放和分发的 AAC 压缩版本，44.1 kHz、双声道。
 
